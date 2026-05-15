@@ -1,9 +1,11 @@
 # Student Management System
 
 ## Overview
-The Student Management System is a console-based Python application developed to manage student records efficiently. The project demonstrates the use of core Python concepts such as functions, lists, dictionaries, loops, conditional statements, and file handling.
+The Student Management System is a menu-driven Python application developed using functions, lists, and file handling concepts to manage student records efficiently.
 
-The system allows users to add, search, view, and delete student records through a menu-driven interface. Student data is stored permanently using a text file.
+The project demonstrates the implementation of functions, lists, and file handling concepts in Python through a real-time student record management system.
+
+The system allows users to add, search, view, and delete student records through a console-based interface. Student data is stored permanently using a text file.
 
 ---
 
@@ -13,10 +15,6 @@ The system allows users to add, search, view, and delete student records through
 - Search Student by ID or Name
 - Delete Student Records
 - View All Students
-- Permanent Data Storage using File Handling
-- Input Validation and Error Handling
-- Menu-Driven Console Interface
-
 ---
 
 ## Technologies Used
@@ -24,7 +22,6 @@ The system allows users to add, search, view, and delete student records through
 - Python
 - File Handling
 - Lists
-- Dictionaries
 - Functions
 
 ---
@@ -107,6 +104,7 @@ Used to save and retrieve student records from the `students.txt` file.
 ## Author
 
 Mithanya Murugesan
+
 LinkedIn: https://www.linkedin.com/in/mithanya-murugesan/
 
 GitHub: https://github.com/Mithanya
